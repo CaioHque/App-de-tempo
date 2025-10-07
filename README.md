@@ -27,3 +27,6 @@ Permite pesquisar qualquer cidade e mostra temperatura, umidade, velocidade do v
 1. Clona este repositório:
    ```bash
    git clone https://github.com/caioHque/App-de-tempo.git
+
+2. Acessar online:
+   👉 [🔗 Acessar o projeto online](https://caiohque.github.io/App-de-tempo/)
